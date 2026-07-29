@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+  xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Mendaco Updates</title>
+    <link>https://github.com/Agoraxa-Lab/mendaco-updates/releases/latest</link>
+    <description>Mendaco software updates</description>
+    <language>ja</language>
+  </channel>
+</rss>
