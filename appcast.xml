@@ -1,10 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0"
-  xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
-  <channel>
-    <title>Mendaco Updates</title>
-    <link>https://github.com/Agoraxa-Lab/mendaco-updates/releases/latest</link>
-    <description>Mendaco software updates</description>
-    <language>ja</language>
-  </channel>
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Mendaco</title>
+        <item>
+            <title>0.3.0</title>
+            <pubDate>Thu, 30 Jul 2026 11:37:18 +0900</pubDate>
+            <link>https://github.com/Agoraxa-Lab/mendaco-updates/releases/latest</link>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Agoraxa-Lab/mendaco-updates/releases/download/v0.3.0-6/Mendaco-0.3.0-6.zip" length="5552337" type="application/octet-stream" sparkle:edSignature="L1mlb/lVwVLlPvocD4+OZK4Ha4d1vNu+PaxHaoRq80ItPSaaQmculPn+qzuZBshl2x5bLDFt7lPzAo/h00CyAw=="/>
+        </item>
+    </channel>
 </rss>
