@@ -3,13 +3,13 @@
     <channel>
         <title>Mendaco</title>
         <item>
-            <title>0.3.0</title>
-            <pubDate>Thu, 30 Jul 2026 11:37:18 +0900</pubDate>
+            <title>0.4.0</title>
+            <pubDate>Tue, 04 Aug 2026 12:09:24 +0900</pubDate>
             <link>https://github.com/Agoraxa-Lab/mendaco-updates/releases/latest</link>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/Agoraxa-Lab/mendaco-updates/releases/download/v0.3.0-6/Mendaco-0.3.0-6.zip" length="5552337" type="application/octet-stream" sparkle:edSignature="L1mlb/lVwVLlPvocD4+OZK4Ha4d1vNu+PaxHaoRq80ItPSaaQmculPn+qzuZBshl2x5bLDFt7lPzAo/h00CyAw=="/>
+            <enclosure url="https://github.com/Agoraxa-Lab/mendaco-updates/releases/download/v0.4.0-7/Mendaco-0.4.0-7.zip" length="6556851" type="application/octet-stream" sparkle:edSignature="NWii6xkZhXybigS8nSX4jU51HDd8RhHDiyE2Uef296Nd/S940JNIyUXwMTllCARil0eGjWSNtQUH3CyJEtovDQ=="/>
         </item>
     </channel>
 </rss>
