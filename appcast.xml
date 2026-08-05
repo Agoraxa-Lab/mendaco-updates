@@ -3,6 +3,23 @@
     <channel>
         <title>Mendaco</title>
         <item>
+            <title>Mendaco は Tellshot になりました</title>
+            <pubDate>Tue, 05 Aug 2026 17:20:00 +0900</pubDate>
+            <link>https://github.com/Agoraxa-Lab/tellshot-updates/releases/download/v0.5.0-8/Tellshot-0.5.0-8.dmg</link>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <p><strong>Mendaco は「Tellshot」に名前が変わりました。</strong>名前変更の都合で、今回だけ自動アップデートでは移行できません。</p>
+                <ol>
+                    <li><a href="https://github.com/Agoraxa-Lab/tellshot-updates/releases/download/v0.5.0-8/Tellshot-0.5.0-8.dmg">Tellshot-0.5.0-8.dmg</a> をダウンロードして開き、Tellshot.app を Applications へドラッグします。</li>
+                    <li>Tellshot を起動します。画面収録の許可を再度求められますが仕様です。</li>
+                    <li>テンプレートと履歴は初回起動時に自動で引き継がれます。引き継ぎを確認してから旧 Mendaco を削除してください。</li>
+                </ol>
+                <p>以降のアップデートは Tellshot 側で従来どおり自動配信されます。</p>
+            ]]></description>
+        </item>
+        <item>
             <title>0.4.0</title>
             <pubDate>Tue, 04 Aug 2026 12:09:24 +0900</pubDate>
             <link>https://github.com/Agoraxa-Lab/mendaco-updates/releases/latest</link>
