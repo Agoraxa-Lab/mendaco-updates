@@ -3,7 +3,7 @@
 > **後継: [tellshot-updates](https://github.com/Agoraxa-Lab/tellshot-updates)** — Mendaco は
 > 「Tellshot」に改名しました(0.5.0 以降)。新しい配信はすべて tellshot-updates で行います。
 > 移行手順は [Tellshot 0.5.1 のリリースノート](https://github.com/Agoraxa-Lab/tellshot-updates/releases/tag/v0.5.1-9)
-> を参照してください。本リポジトリは旧 0.4.0 ユーザーの feed 参照先として当面維持します。
+> を参照してください。本リポジトリは 2026-08-06 にクローズしました(feed 配信終了・アーカイブ済み)。
 
 Mendaco のソフトウェア更新配信専用リポジトリです。
 
